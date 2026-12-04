@@ -136,7 +136,6 @@ Premium expiry is tracked automatically after approval.
 ## 🔮 Future Improvements
 
 - Real payment gateway with webhook verification
-- Rate limiting and security headers
 - Automated tests
 - Outfit history and user feedback on results
 
